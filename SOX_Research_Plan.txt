@@ -1,0 +1,17 @@
+(1) Establish the late-2026 baseline for the PHLX Semiconductor Sector Index (SOX) and top-down industry projections:
+   (a) current index level, 2025-2026 performance, constituent weightings and Nasdaq PHLX capping rules, and valuation multiples (forward P/E, EV/EBITDA, price-to-sales) relative to 10-year historical averages
+   (b) consensus analyst revenue and EPS growth expectations for major SOX segments (fabless compute/AI, foundries, memory, analog, and wafer fab equipment) alongside multi-year global semiconductor revenue forecasts from WSTS, SEMI, and major market research firms through 2029
+
+(2) Evaluate secular demand drivers and end-market trajectories for 2027-2029:
+   (a) hyperscaler AI data center capex sustainability, monetization/ROI trends, and the structural shift among GPU training, inference workloads, custom ASICs, and sovereign AI infrastructure
+   (b) edge AI device upgrade cycles (PCs, smartphones) and automotive, industrial, and communications demand trends for analog, MCU, and power semiconductors
+
+(3) Analyze supply-side capacity expansion, technology roadmaps, and memory/equipment cyclicality across 2027-2029:
+   (a) leading-edge logic node ramps (2nm-class and sub-2nm nodes), advanced packaging capacity, and HBM/DRAM/NAND supply-demand balances and pricing outlooks
+   (b) global fab construction timelines—including government-subsidized fabs entering production in 2027-2028—wafer fab equipment spending cycles, and potential overcapacity or utilization risks
+
+(4) Assess macroeconomic, monetary, and geopolitical factors impacting SOX earnings and valuation multiples through 2029, including interest rate expectations, global GDP projections, trade tariffs, export control policies, and geographic supply-chain reshoring costs.
+
+(5) Examine historical semiconductor industry cycles (duration, inventory peaks/troughs, and peak-to-trough index drawdowns) alongside late-2026 inventory and book-to-bill indicators to map where 2027, 2028, and 2029 likely sit within the broader chip cycle.
+
+(6) Construct bull, base, and bear scenario outlooks for the SOX index trajectory in 2027, 2028, and 2029 based on projected constituent earnings compounding, margin dynamics, and valuation multiple expansion or compression, identifying key leading indicators and inflection catalysts for each year.
