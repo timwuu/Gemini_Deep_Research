@@ -1,0 +1,15 @@
+(1) Establish TSM (NYSE: TSM) and underlying TSMC (2330.TW) baseline financial and valuation metrics as of late 2026, including share price, market capitalization, trailing and forward P/E ratios, EV/EBITDA, dividend yield, and recent quarterly/annual financial performance from official SEC 20-F/6-K filings and earnings releases.
+
+(2) Gather Wall Street sell-side analyst consensus estimates and institutional long-term projections for 2027, 2028, and 2029, capturing expected revenue growth, gross and operating margins, EPS, free cash flow, and multi-year price targets.
+
+(3) Analyze core revenue and margin drivers through 2029:
+   (a) leading-edge process node roadmaps and commercialization timelines (N2, N2P, A16, and A14), including expected yields, customer adoption, and average selling price trends
+   (b) advanced packaging capacity expansion (CoWoS, SoIC) and multi-year demand trajectories for AI accelerators, high-performance computing, and edge AI silicon
+
+(4) Evaluate capital expenditure trajectories, depreciation headwinds, and overseas fab ramp-up economics across Taiwan, the United States (Arizona), Japan (Kumamoto), and Germany, assessing their net impact on profitability and return on invested capital between 2027 and 2029.
+
+(5) Examine competitive dynamics and customer concentration risks through 2029, comparing TSMC's technology lead and market share against Samsung Foundry and Intel Foundry, as well as dual-sourcing strategies among top fabless clients.
+
+(6) Assess macroeconomic, semiconductor cycle, foreign exchange (USD/TWD), and geopolitical/regulatory factors—including trade tariffs, export controls, government subsidies, and cross-strait risk premiums—that influence TSM's valuation multiple.
+
+(7) Construct bull, base, and bear valuation scenarios for 2027, 2028, and 2029 by modeling projected EPS and free cash flow against historical and semiconductor-peer valuation multiples to determine potential price ranges and multi-year trend trajectories.

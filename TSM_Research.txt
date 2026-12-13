@@ -1,0 +1,55 @@
+Framing the 2026–2029 Analysis
+I am structuring my research around a comprehensive multi-year outlook for TSMC through 2029. Key components of this evaluation include late-2026 baseline financial metrics, long-term consensus estimates, leading-edge node roadmaps (such as N2, A16, and A14), and advanced packaging trends like CoWoS. I will also incorporate the margin impacts of overseas fab expansion, shifts in the competitive landscape, and broader macroeconomic and geopolitical variables to construct multi-scenario valuation models.
+
+Identifying Immediate Information Needs
+To establish an accurate starting point as of December 2026, I need to confirm the most recent financial data, including stock prices for both TSM and 2330.TW, Q3 2026 earnings, and recent monthly revenue reports. Additionally, gathering specific timelines on next-generation process nodes and institutional long-term forecasts for 2027 through 2029 is essential to anchor my growth projections.
+
+Initiating Baseline Information Gathering
+I am now executing a broad set of initial queries to gather the latest late-2026 baseline financials, monthly sales performance, Wall Street long-term consensus estimates, process node timelines, and advanced packaging capacity updates.
+
+Q3 2026 Performance & Margins
+I have identified strong financial figures from TSMC's Q3 2026 results, noting net revenue of $46.72 billion and an EPS of NT$29.43. The company achieved a gross margin of 66.4% and an operating margin of 58.7%, alongside optimistic Q4 2026 revenue guidance ranging between $52.3 billion and $54.3 billion.
+
+November 2026 Revenue Growth
+TSMC's recent revenue report reveals that year-to-date revenue from January through November 2026 reached NT$5,047.52 billion, demonstrating a substantial 45.3% year-over-year increase compared to the same period in 2025.
+
+Gathering Financial & Strategic Details
+To build a comprehensive model for the 2027 to 2029 outlook, I am diving deeper into the Q3 financial statements and the November revenue details to extract segment breakdowns and capital expenditures. Concurrently, I will research analyst consensus estimates, advanced node and packaging roadmaps, global expansion impacts, and competitive market share dynamics.
+
+Synthesizing Baseline Financials & Long-Term Estimates
+I have established a solid financial baseline: November 2026 revenue reached NT$561.91 billion, up 63.5% year-over-year, following a strong Q3 2026 with $46.72 billion in net revenue and a 66.4% gross margin. Wall Street consensus shows strong multi-year earnings momentum, projecting ADR EPS to grow from $17.50 in 2026 to $23.42 in 2027 and $29.88 in 2028. Additionally, the advanced packaging landscape is seeing major expansion, with CoWoS capacity projected to scale significantly through 2028 alongside 10–20% pricing increases to meet surging AI accelerator demand.
+
+Resolving Remaining Analytical Gaps
+Despite the rich baseline data, several critical pieces are missing for a complete 2029 valuation. I still need 2029 consensus EPS, revenue, and free cash flow estimates, as well as a detailed Q3 revenue breakdown by process node and platform. I also lack concrete figures on N2, A16, and A14 yields and pricing, the exact gross margin dilution from overseas fabs in Arizona, Japan, and Germany, and recent updates on competitive market share against Intel and Samsung. Furthermore, I need to factor in the latest US export controls, tariff impacts, and currency sensitivity.
+
+Targeting Deep-Dive Drivers and Risk Factors
+Next, I am launching targeted investigations to capture 2028–2029 consensus revenue and cash flow expectations alongside Q3 node breakdowns. I will also look into leading-edge yield trends, overseas expansion economics, competitive dynamics with rival foundries, customer concentration risks, and geopolitical or currency headwinds.
+
+Valuation Baseline & Market Share
+I have established TSMC's latest market baseline as of December 11, 2026, with the ADR trading at $330.97, representing a trailing P/E ratio around 21.3x to 22.45x and a forward P/E between 13.84x and 15.95x. Operationally, TSMC continues to dominate the pure-play foundry market with over 72% share in Q2 2026, commanding more than 90% of leading-edge advanced-node production. While Intel's 18A yields have improved, they still lag TSMC's N2 node, keeping major hyperscalers heavily reliant on TSMC for both smartphone and AI accelerator capacity.
+
+Node Roadmaps & Overseas Dilution
+Reviewing the process roadmap, TSMC's N2 is actively ramping and accounted for 8% of Q3 wafer revenue, with plans to more than double N2 capacity in 2027. However, most mainstream customers are expected to stay on N2 variants before migrating directly to A14 in 2028, making the A16 node with backside power delivery a specialized option primarily for high-power AI chips. Meanwhile, overseas expansion in Arizona, Kumamoto, and Dresden is projected to dilute consolidated gross margins by roughly 2 percentage points in 2026, widening to 3 to 4 points over the multi-year buildout.
+
+Filling Long-Term & Macro Gaps
+While I have clear 2026 performance and 2027–2028 EPS expectations, I still need complete consensus revenue, capital expenditure, and free cash flow projections extending through 2029. Additionally, I must clarify specific macroeconomic and geopolitical variables—including USD/TWD exchange rate sensitivity, US tariff policies, export controls, and the valuation discount applied to Taiwan-based operations—to finalize the multi-scenario modeling.
+
+Synthesizing Multi-Year Financial Drivers
+I have gathered critical inputs for TSMC's long-term trajectory: 2026 revenue is expected to grow near 44% in USD terms, driven by advanced nodes and strong 2nm demand. Capital expenditure estimates for 2027 are projected between $78 billion and $90 billion, while Q3 gross margins are holding near 66.4% despite ongoing dilution from overseas fab operations and rapid 2nm scaling. Geopolitical headwinds, including tighter US export controls and potential tariff actions, remain key risks to the multiple.
+
+Finalizing Mathematical Projections
+All key fundamental drivers, supply-demand capacity timelines, and valuation parameters have been collected. I now need to consolidate these multi-year revenue, EPS, CapEx, and free cash flow metrics to build a cohesive valuation framework through 2029.
+
+Executing Multi-Scenario Valuation Calculations
+I will now run numerical calculations to verify the baseline metrics, derive implied financial projections from 2026 to 2029, and compute precise Bull, Base, and Bear share price targets before concluding the analysis.
+Constructing Multi-Year Valuation Scenarios
+I have completed all necessary quantitative checks and constructed the multi-year valuation scenarios for TSMC through 2029. Anchoring on the December 11, 2026 baseline ADR price of $330.97, I verified that the company is trading at implied forward P/E multiples of roughly 18.91x for 2026E and 14.13x for 2027E. In my Base Case, accounting for steady N2 adoption, CoWoS expansion, and eventual A14 ramps alongside overseas fab dilution, EPS is projected to reach $29.00 in 2028 and $33.50 in 2029.
+
+Summarizing Bull and Bear Outcomes
+Under an optimistic Bull Case where AI infrastructure capex surprises to the upside and advanced packaging pricing power strengthens further, TSMC's valuation could expand considerably, driven by 2029 EPS potentially reaching $43.00. Conversely, a Bear Case incorporating a pronounced AI digestion cycle, softer cloud spending, and heavier margin drag from overseas operations would compress both earnings growth and valuation multiples through 2029.
+
+Concluding the Research Phase
+All financial metrics, node roadmaps, competitive dynamics, and macroeconomic risk factors are now fully verified and integrated. With the scenario models finalized and grounded in late-2026 primary disclosures and institutional consensus data, I am ready to conclude the research process and present the comprehensive outlook.
+
+The initial research returned a massive amount of information. I'm now deeply analyzing and organizing all of it to make sure the report flows well and hits every key point. Because this is a thorough deep dive, putting the final report together can take up to 30 minutes.
+Now comes the heavy lifting! I’m synthesizing everything into a comprehensive report, cross-checking the details, and polishing it up. Crafting a thorough piece of work like this can take several minutes, so feel free to step away while I finish up.
