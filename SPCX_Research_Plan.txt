@@ -1,0 +1,14 @@
+(1) Verify the current corporate, listing, and ticker status of Space Exploration Technologies Corp (SpaceX) and the ticker symbol SPCX as of December 2026, determining whether SpaceX or Starlink has completed an IPO, whether SPCX refers to an active SpaceX public equity, a pre-IPO secondary market identifier, or an unrelated exchange-traded fund, and establishing the latest baseline share price, share count, and implied valuation.
+
+(2) Compile historical and recent (2023–2026) financial, operational, and valuation data for SpaceX:
+   (a) private tender offer valuations, secondary market pricing history, or public trading performance
+   (b) revenue, margin, and cash flow estimates broken down by segment (Starlink broadband and direct-to-cell, commercial launch, and NASA/DoD Starshield contracts)
+   (c) operational KPIs including Starlink active subscriber count, ARPU trends, orbital launch cadence, and Starship reusability milestones
+
+(3) Investigate key commercial, technological, and capital-markets catalysts projected to drive revenue and valuation growth across 2027, 2028, and 2029, including Starship full operational deployment, next-generation Starlink satellite rollouts, global direct-to-cell partnerships, government defense expansion, and potential IPO or Starlink spin-off events.
+
+(4) Assess competitive, regulatory, and macroeconomic factors through 2029, examining rival launch and LEO broadband entrants (such as Amazon Project Kuiper, Blue Origin, Rocket Lab, and international constellations), FCC/ITU spectrum and orbital licensing constraints, capital expenditure intensity, and interest-rate effects on aerospace and telecom valuation multiples.
+
+(5) Gather published institutional analyst forecasts, investment bank research, and secondary-market pricing models covering SpaceX's projected enterprise value and per-share trajectory over the 2027–2029 horizon.
+
+(6) Synthesize bull, base, and bear share-price and trend scenarios for 2027, 2028, and 2029 using sum-of-the-parts (Starlink vs. Launch/Space Systems) and EV/Revenue or EV/EBITDA valuation frameworks, incorporating dilution assumptions, public-vs-private liquidity adjustments, and key downside execution risks.
