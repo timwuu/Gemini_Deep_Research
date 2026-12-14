@@ -1,0 +1,13 @@
+(1) Establish the late-2026 Bitcoin market baseline, including current spot price, market capitalization, realized price, post-2024 halving cycle performance across 2025–2026, spot ETF assets under management, and aggregate corporate and sovereign holdings.
+
+(2) Gather and compare institutional, asset manager, and quantitative analyst price targets and trend projections for 2027, 2028, and 2029, documenting bull, base, and bear scenarios along with their underlying valuation models (such as global liquidity correlation, power-law corridors, stock-to-flow, and gold market-cap parity).
+
+(3) Analyze Bitcoin supply mechanics and cyclical dynamics around the projected 2028 halving:
+   (a) expected block reward reduction, annual issuance rate decline, and miner profitability/hashrate capitulation thresholds
+   (b) historical pre-halving consolidation and post-halving expansion patterns vs. structural shifts caused by institutional ETF inflows and derivatives liquidity
+
+(4) Evaluate structural demand drivers through 2029, examining spot Bitcoin ETF flow projections, institutional portfolio allocation trends (pension funds, endowments, wealth platforms), corporate treasury adoption, potential sovereign strategic reserves, and Bitcoin Layer-2/ecosystem developments.
+
+(5) Assess the 2027–2029 macroeconomic and regulatory environment influencing crypto asset valuations, including major central bank interest rate and global M2 liquidity trajectories, fiscal deficit and sovereign debt dynamics, US dollar trends, and regulatory milestones across the US, EU, and major Asian jurisdictions.
+
+(6) Identify key downside risks and tail scenarios that could disrupt bullish forecasts between 2027 and 2029, such as macro recessions or liquidity contractions, leveraged corporate treasury unwinds, major exchange/custodian failures, quantum computing threats to cryptography, and adverse taxation or regulatory crackdowns.
