@@ -1,0 +1,14 @@
+(1) Verify Anthropic, PBC's current listing status and baseline valuation as of late 2026:
+   (a) determine whether Anthropic has completed an IPO or trades publicly under ticker ANT, or remains privately held with secondary market pricing (e.g., Forge Global, EquityZen, Hiive)
+   (b) collect historical primary funding round valuations, implied share prices, share count/dilution history, and major strategic stakes (such as Amazon and Alphabet)
+   (c) document any announced IPO timelines, SEC S-1 filings, or lock-up/liquidity events
+
+(2) Gather Anthropic's recent financial performance and unit economics through 2026, including annual recurring revenue (ARR) growth, revenue breakdown (enterprise API, cloud partner channels like AWS Bedrock and Google Cloud Vertex AI, and consumer subscriptions), gross margins, compute/training expenditures, and projected path to free cash flow breakeven.
+
+(3) Collect existing market forecasts, institutional analyst targets, and secondary market price trends for Anthropic across 2027, 2028, and 2029, alongside valuation multiples of comparable frontier AI labs and high-growth enterprise AI software peers.
+
+(4) Analyze core growth drivers and competitive positioning from 2027 to 2029, evaluating Claude model release trajectories, enterprise adoption of agentic workflows, government/defense contracts, and competitive dynamics against OpenAI, Google, xAI, and open-weight models.
+
+(5) Assess key structural risks, cost pressures, and governance constraints that could compress multiples or share prices through 2029, including compute and energy supply bottlenecks, model commoditization, copyright and regulatory compliance outcomes, and the financial implications of Anthropic's Public Benefit Corporation (PBC) charter and Long-Term Benefit Trust structure.
+
+(6) Construct quantitative bull, base, and bear valuation and share-price scenarios for 2027, 2028, and 2029 based on projected revenue trajectories, margin expansion assumptions, expected equity dilution, and comparable EV/Revenue or EV/ARR multiples.

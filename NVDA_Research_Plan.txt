@@ -1,0 +1,18 @@
+(1) Inspect the user's uploaded notebook sources to extract any underlying semiconductor sector (SOX) assumptions, macroeconomic baselines, valuation frameworks, or prior forecast data relevant to NVIDIA's 2027–2029 trajectory.
+
+(2) Gather NVIDIA's latest financial and market baseline as of December 2026 from SEC filings, earnings releases, and market data, including current share price, market capitalization, trailing and forward valuation multiples (P/E, EV/EBITDA, EV/FCF), gross and operating margin trends, and management guidance.
+
+(3) Collect institutional consensus estimates, analyst ratings, and long-term quantitative forecasts for NVIDIA covering calendar and fiscal years 2027, 2028, and 2029:
+   (a) projected revenue, EPS, and free cash flow trajectories
+   (b) multi-year price targets, implied compound annual growth rates, and dispersion between bullish and bearish institutional models
+
+(4) Evaluate NVIDIA's 2027–2029 product roadmap and demand catalysts, examining the commercialization and margin impact of Rubin and subsequent architectures, rack-scale systems, Spectrum-X/NVLink networking, sovereign AI deployments, physical/agentic AI workloads, and recurring software revenue.
+
+(5) Analyze supply chain constraints, competitive pressures, and regulatory risks through 2029:
+   (a) TSMC leading-edge foundry nodes and advanced packaging capacity alongside next-generation HBM memory supply and cost dynamics
+   (b) market share and pricing pressures from hyperscaler custom silicon (ASICs) and merchant accelerator competitors
+   (c) evolving export controls, trade tariffs, and geopolitical risks affecting international data center sales
+
+(6) Assess hyperscaler capital expenditure sustainability, enterprise AI return on investment, and broader semiconductor cycle dynamics to identify inflection points between growth acceleration, normalization, or cyclical digestion across 2027–2029.
+
+(7) Construct scenario-based price and trend projections (bull, base, and bear cases) for 2027, 2028, and 2029 by modeling EPS and free cash flow trajectories, share repurchase effects, margin normalization, and valuation multiple compression or expansion relative to historical and sector benchmarks.
