@@ -1,0 +1,43 @@
+A typical Deep Research plan for forecasting a stock's price trend breaks the problem into structured phases—combining fundamental, quantitative, and macro data before synthesizing scenarios.
+
+### Sample Deep Research Plan: Stock Price Trend Forecast
+
+**1. Define Scope & Target Baseline**
+
+* Identify the target company/ticker, current share price, market capitalization, and recent 52-week trading range.
+* Establish the forecast horizon (e.g., short-term 3–6 months vs. medium-term 1–3 years).
+
+**2. Historical Price & Technical Trend Analysis**
+
+* Analyze multi-year historical price action, trading volume, and volatility regimes.
+* Identify key support/resistance levels, moving averages (50-day, 200-day), and momentum indicators to evaluate current market positioning.
+
+**3. Fundamental & Financial Performance Review**
+
+* Examine recent quarterly and annual earnings reports (revenue growth, operating margins, free cash flow, and debt-to-equity ratios).
+* Compare current valuation multiples (forward P/E, EV/EBITDA, Price-to-Sales) against historical averages and direct industry peers.
+
+**4. Growth Catalysts, Competitive Moat & Industry Dynamics**
+
+* Assess upcoming product launches, capital expenditure plans, customer demand trends, and pricing power.
+* Map competitive threats, market share shifts, and supply chain dependencies.
+
+**5. Macroeconomic & Sector Headwinds/Tailwinds**
+
+* Evaluate sensitivity to interest rates, inflation, currency fluctuations, and regulatory or tariff changes.
+* Review consensus analyst estimates, institutional ownership shifts, and options-implied volatility.
+
+**6. Scenario Modeling & Synthesis**
+
+* Construct **Bull, Base, and Bear** price trend scenarios with explicit assumptions and key triggers for each.
+* Summarize primary downside risks, invalidation signals, and key upcoming dates (earnings releases, macro data drops) to monitor.
+
+---
+
+### How You Can Customize This in Deep Research
+
+When Deep Research generates a plan like this, you can edit it before running by:
+
+* **Adding a specific ticker and timeframe** (e.g., *"Focus on Alphabet (GOOGL) over a 12-to-24-month horizon"*).
+* **Weighting specific methodologies** (e.g., *"Prioritize free cash flow multiples and AI capex ROI over technical indicators"*).
+* **Adding comparative benchmarks** (e.g., *"Benchmark performance against the PHLX Semiconductor Index (SOX) or S&P 500"*).
