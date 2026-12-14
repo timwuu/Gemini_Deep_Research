@@ -1,0 +1,16 @@
+(1) Inspect the attached notebook sources and any prior research outputs within the notebook (such as existing Alphabet and PHLX Semiconductor Sector forecasts) to extract relevant macro, AI infrastructure, and semiconductor cycle assumptions, as well as any Oracle-specific data or analytical frameworks.
+
+(2) Gather Oracle Corporation's baseline financial, operational, and market metrics as of December 2026 from SEC filings (10-K, 10-Q) and earnings releases:
+   (a) current share price, market capitalization, enterprise value, and historical stock trend through 2026
+   (b) FY2026 full-year and FY2027 year-to-date revenue, operating margins, EPS, free cash flow, and total debt/leverage profile
+   (c) Remaining Performance Obligations (RPO), cloud backlog conversion timelines, and management's latest multi-year financial guidance through FY2029
+
+(3) Analyze Oracle's primary growth engines and structural revenue drivers for 2027 through 2029:
+   (a) Oracle Cloud Infrastructure (OCI) capacity buildout, AI compute/GPU cluster demand, and multi-cloud database partnerships with AWS, Microsoft Azure, and Google Cloud
+   (b) SaaS and enterprise software trajectories across Fusion Cloud ERP, NetSuite, and Oracle Health (Cerner) integration
+
+(4) Evaluate capital allocation, CapEx intensity, and margin pressures, examining how multi-year data center expansion affects depreciation schedules, free cash flow generation, debt servicing, and share repurchases or dividend growth between 2027 and 2029.
+
+(5) Collect institutional equity research estimates, consensus revenue/EPS projections, and valuation benchmarks (forward P/E, EV/EBITDA, EV/FCF) for FY2027, FY2028, and FY2029, comparing Oracle's growth-adjusted valuation against hyperscaler peers.
+
+(6) Synthesize year-by-year price range projections and trend outlooks (bull, base, and bear scenarios) for calendar years 2027, 2028, and 2029, identifying key catalysts, valuation multiple sensitivity, and downside risks such as AI CapEx cyclicality or cloud market share competition.
